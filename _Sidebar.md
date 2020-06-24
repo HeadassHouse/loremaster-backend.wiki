@@ -1,7 +1,4 @@
 ## [Home](https://github.com/HeadassHouse/loremaster-backend/wiki)
-## Database
-#### [Database Setup](https://github.com/HeadassHouse/loremaster-backend/wiki/Database-Creation)
-#### [Using ```database.js``` file](https://github.com/HeadassHouse/loremaster-backend/wiki/Using-Database-File)
 ## API Spec
 ### Account 
 #### [Account Queries](https://github.com/HeadassHouse/loremaster-backend/wiki/Account-Queries)
@@ -9,6 +6,8 @@
 ### Map
 #### [Map Queries](http://localhost:4000)
 #### [Map Mutations](http://localhost:4000)
-
+## Database
+#### [Database Setup](https://github.com/HeadassHouse/loremaster-backend/wiki/Database-Creation)
+#### [Using ```database.js``` file](https://github.com/HeadassHouse/loremaster-backend/wiki/Using-Database-File)
 ## Utilities
 #### [Where Clause](http://localhost:4000)
