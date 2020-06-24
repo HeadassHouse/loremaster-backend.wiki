@@ -1,0 +1,1 @@
+# Configuring the database for running locally
