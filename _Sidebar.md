@@ -1,2 +1,2 @@
 # [Landing page] ()
-# [Database Setup] () 
+# [Database Setup] (https://github.com/HeadassHouse/loremaster-backend/wiki/Database-Creation) 
