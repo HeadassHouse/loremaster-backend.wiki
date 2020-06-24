@@ -4,7 +4,7 @@
 #### [Using ```database.js``` file](https://github.com/HeadassHouse/loremaster-backend/wiki/Using-Database-File)
 ## API Spec
 ### Account 
-#### [Account Queries](http://localhost:4000)
+#### [Account Queries](https://github.com/HeadassHouse/loremaster-backend/wiki/Account-Queries)
 #### [Account Mutations](http://localhost:4000)
 ### Map
 #### [Map Queries](http://localhost:4000)
