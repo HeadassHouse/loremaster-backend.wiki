@@ -1,6 +1,6 @@
 ## Database
 #### [Database Setup](http://localhost:4000)
-#### [Using ```database.js``` file](http://localhost:4000)
+#### [Using ```database.js``` file](https://github.com/HeadassHouse/loremaster-backend/wiki/Using-Database-File)
 ## API Spec
 ### Account 
 #### [Account Queries](http://localhost:4000)
