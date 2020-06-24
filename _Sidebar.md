@@ -1,1 +1,1 @@
-# [Database Creation](https://github.com/HeadassHouse/loremaster-backend/wiki/Database-Creation)
+### [Database Creation](https://github.com/HeadassHouse/loremaster-backend/wiki/Database-Creation)
