@@ -13,7 +13,7 @@ $ npm install
 ```
 
 ## Configuring the DB
-This can be found [here]()
+This can be found [here](https://github.com/HeadassHouse/loremaster-backend/wiki/Database-Creation)
 
 ## Starting the project
 The project will begin running on port 4000
