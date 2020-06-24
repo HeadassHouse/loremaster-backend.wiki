@@ -1,6 +1,6 @@
 ## [Home](https://github.com/HeadassHouse/loremaster-backend/wiki)
 ## Database
-#### [Database Setup](http://localhost:4000)
+#### [Database Setup](https://github.com/HeadassHouse/loremaster-backend/wiki/Database-Creation)
 #### [Using ```database.js``` file](https://github.com/HeadassHouse/loremaster-backend/wiki/Using-Database-File)
 ## API Spec
 ### Account 
