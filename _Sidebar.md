@@ -1,3 +1,4 @@
+## [Home](https://github.com/HeadassHouse/loremaster-backend/wiki)
 ## Database
 #### [Database Setup](http://localhost:4000)
 #### [Using ```database.js``` file](https://github.com/HeadassHouse/loremaster-backend/wiki/Using-Database-File)
