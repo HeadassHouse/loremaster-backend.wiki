@@ -5,7 +5,7 @@
 ## API Spec
 ### Account 
 #### [Account Queries](https://github.com/HeadassHouse/loremaster-backend/wiki/Account-Queries)
-#### [Account Mutations](http://localhost:4000)
+#### [Account Mutations](https://github.com/HeadassHouse/loremaster-backend/wiki/Account-Mutations)
 ### Map
 #### [Map Queries](http://localhost:4000)
 #### [Map Mutations](http://localhost:4000)
