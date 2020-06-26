@@ -1,1 +1,1 @@
-##### Page written by [River Marks](https://github.com/rmarks6767)
+##### Check out our githubs! [Peter Flores](https://github.com/peteraflores) [River Marks](https://github.com/rmarks6767)
