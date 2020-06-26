@@ -24,4 +24,4 @@ The project will begin running on port 4000
 ```sh
 $ npm start 
 ```
-Now navigate [here](localhost:4000/graphql) (localhost:4000/graphql) to get started
+Now navigate [here](localhost:4000/graphql) to get started
