@@ -10,4 +10,4 @@
 #### [Database Setup](https://github.com/HeadassHouse/loremaster-backend/wiki/Database-Creation)
 #### [Using ```database.js``` file](https://github.com/HeadassHouse/loremaster-backend/wiki/Using-Database-File)
 ## Utilities
-#### [Where Clause](http://localhost:4000)
+#### [Where Clause](https://github.com/HeadassHouse/loremaster-backend/wiki/Where-Clause)
