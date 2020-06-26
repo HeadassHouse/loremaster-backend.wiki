@@ -5,7 +5,7 @@
 #### [Account Mutations](https://github.com/HeadassHouse/loremaster-backend/wiki/Account-Mutations)
 ### Map
 #### [Map Queries](https://github.com/HeadassHouse/loremaster-backend/wiki/Map-Queries)
-#### [Map Mutations](http://localhost:4000)
+#### [Map Mutations](https://github.com/HeadassHouse/loremaster-backend/wiki/Map-Mutations)
 ## Database
 #### [Database Setup](https://github.com/HeadassHouse/loremaster-backend/wiki/Database-Creation)
 #### [Using ```database.js``` file](https://github.com/HeadassHouse/loremaster-backend/wiki/Using-Database-File)
