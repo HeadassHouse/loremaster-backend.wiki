@@ -31,7 +31,7 @@ query {
 }
 ```
 
-A JSON formatted query:
+What the return looks like:
 ```json
 {
   "data": {
