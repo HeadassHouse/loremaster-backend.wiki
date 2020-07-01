@@ -1,6 +1,6 @@
 ## [Home](https://github.com/HeadassHouse/loremaster-backend/wiki)
 ## API Spec
-### [General Query Writing](https://localhost:3000)
+### [General Query Writing](https://github.com/HeadassHouse/loremaster-backend/wiki/General-Query-Writing)
 ### Account 
 #### [Account Queries](https://github.com/HeadassHouse/loremaster-backend/wiki/Account-Queries)
 #### [Account Mutations](https://github.com/HeadassHouse/loremaster-backend/wiki/Account-Mutations)
