@@ -1,4 +1,3 @@
-# General Query Writing
 The general structure is broken into two main pieces, the query, and the optional variables portion. 
 ```js
 { 
