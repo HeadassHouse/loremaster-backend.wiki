@@ -34,5 +34,17 @@ query {
 A JSON formatted query:
 ```json
 {
+  "data": {
+    "login": {
+      "_id": "000000000000000000000000",
+      "name": "John Smith",
+      "userName": "jsmith",
+      "email": "jsmith@test.com",
+      "friends": [
+        "000000000000000000000001",
+        "000000000000000000000002"
+      ]
+    }
+  }
 }
 ```
