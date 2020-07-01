@@ -1,5 +1,3 @@
-# Account Query
-
 ## GraphQL Spec
 ```gql
 type Account {
